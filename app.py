@@ -10,3 +10,13 @@ print("my name is" + name + "my last name is" + last_name)
 prompt = int(input(" what is your age"))
 age = 15
 print(f'my age is {age}')
+#boolean types
+sunnyOutside = True
+classInSession = True
+prompt1 = input("is class in session")
+prompt2 = input("is it sunny out side?")
+print(f'class is in session {classInSession}')
+print(f'sunny outside{sunnyOutside}')
+prompt3 = input("what is the price of bulls tickets?")
+bullsTickets= 300.00
+print(f'the prince of bulls tickets{bullsTickets}')
